@@ -12,6 +12,7 @@ This repository is intentionally runtime-neutral. Different agents and editors l
 | --- | --- | --- |
 | CNBC Quotes | `skills/cnbc-quotes` | Fetch CNBC quotes and grouped market snapshots with per-symbol errors, source timestamps, age checks where the source gives a full timestamp, and separate regular/extended-session values; bundled stdlib-only Python CLI. |
 | Conventional Commits | `skills/conventional-commits` | Conventional Commits 1.0.0 reference for writing or amending git commit messages. |
+| DESIGN.md | `skills/design-md` | Create, extract, update, validate, or export `DESIGN.md` files using Google's official specification and CLI. |
 | Gemini Image CLI | `skills/gemini-image-cli` | Generate and edit images through Gemini-compatible endpoints with a bundled Bash CLI. |
 | GitHub Proxy | `skills/github-proxy` | Route GitHub URLs through `gh-proxy.org` when github.com is timing out, refusing connections, or returning empty responses. |
 | PDF Region Crop | `skills/pdf-region-crop` | Render PDF pages and capture arbitrary rectangular regions (figures, tables, text fragments, titles, formulas) as high-resolution PNGs cut from the original page, with a bundled Python CLI. |

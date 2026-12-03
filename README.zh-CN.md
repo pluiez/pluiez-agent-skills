@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | CNBC Quotes | `skills/cnbc-quotes` | 查询 CNBC 行情及分组市场快照，保留单标的错误、来源时间、来源给出完整时间时的报价年龄检查，以及独立的常规/盘前盘后行情；内置仅使用标准库的 Python CLI。 |
 | Conventional Commits | `skills/conventional-commits` | 编写或修改 git commit message 时遵循的 Conventional Commits 1.0.0 规范参考。 |
+| DESIGN.md | `skills/design-md` | 使用 Google 官方规范和命令行工具创建、更新、校验或导出 `DESIGN.md`，也可从现有项目提取设计规则。 |
 | Gemini Image CLI | `skills/gemini-image-cli` | 通过 Gemini-compatible endpoint 生成和编辑图像，内置一个 Bash CLI。 |
 | GitHub Proxy | `skills/github-proxy` | 当 github.com 超时、连接被拒或返回空响应时，将 GitHub URL 通过 `gh-proxy.org` 转发。 |
 | PDF Region Crop | `skills/pdf-region-crop` | 渲染 PDF 页面，并从原页面截取任意矩形区域（图、表、正文片段、标题、公式）为高清 PNG，内置一个 Python CLI。 |

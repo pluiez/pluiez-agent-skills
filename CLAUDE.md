@@ -59,6 +59,18 @@ Format: `<type>[(scope)][!]: <description>`. Common types: `feat`, `fix`, `docs`
 
 House rule: do NOT append `Co-Authored-By:` or other AI/tool-attribution trailers unless the user explicitly asks.
 
+## design-md Skill
+
+Create, extract, update, validate, or export `DESIGN.md` using Google's official specification and CLI. The skill has no bundled scripts or reference files. It uses `npx` (from npm) to run `@google/design.md` and requires access to the npm registry if the package is not cached.
+
+```sh
+npx -y --package @google/design.md designmd spec --rules
+npx -y --package @google/design.md designmd lint --format json DESIGN.md
+npx -y --package @google/design.md designmd export --help
+```
+
+Read the specification before authoring or editing. Validate the actual target file before exporting and check CLI help for supported formats. If the CLI is unavailable, consult the official specification and report validation as incomplete.
+
 ## gemini-image-cli Skill
 
 The bundled script requires `curl`, `jq`, and `base64`.
